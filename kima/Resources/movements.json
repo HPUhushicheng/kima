@@ -1,0 +1,74 @@
+[
+  {
+    "id": "11111111-1111-1111-1111-111111111111",
+    "name": "起势",
+    "level": 1,
+    "duration": 20,
+    "steps": ["双脚与肩同宽", "沉肩坠肘", "缓慢抬手后下按"],
+    "breathPattern": "吸-呼",
+    "pathAssetName": "rise_start"
+  },
+  {
+    "id": "22222222-2222-2222-2222-222222222222",
+    "name": "野马分鬃",
+    "level": 1,
+    "duration": 25,
+    "steps": ["重心转移", "一手前棚", "另一手按向胯侧"],
+    "breathPattern": "吸-呼-呼",
+    "pathAssetName": "wild_horse"
+  },
+  {
+    "id": "33333333-3333-3333-3333-333333333333",
+    "name": "白鹤亮翅",
+    "level": 1,
+    "duration": 24,
+    "steps": ["右手上提", "左手下按", "胸背舒展定式"],
+    "breathPattern": "吸-停-呼",
+    "pathAssetName": "white_crane"
+  },
+  {
+    "id": "44444444-4444-4444-4444-444444444444",
+    "name": "搂膝拗步",
+    "level": 2,
+    "duration": 28,
+    "steps": ["转腰带手", "前弓步推掌", "后脚稳固支撑"],
+    "breathPattern": "吸-呼",
+    "pathAssetName": "brush_knee"
+  },
+  {
+    "id": "55555555-5555-5555-5555-555555555555",
+    "name": "手挥琵琶",
+    "level": 2,
+    "duration": 24,
+    "steps": ["后坐虚步", "双手合抱", "前后开合有序"],
+    "breathPattern": "吸-呼-吸",
+    "pathAssetName": "lute_hand"
+  },
+  {
+    "id": "66666666-6666-6666-6666-666666666666",
+    "name": "倒卷肱",
+    "level": 2,
+    "duration": 30,
+    "steps": ["退步沉肘", "引手后撤", "前手平推"],
+    "breathPattern": "呼-吸-呼",
+    "pathAssetName": "repulse_monkey"
+  },
+  {
+    "id": "77777777-7777-7777-7777-777777777777",
+    "name": "揽雀尾",
+    "level": 3,
+    "duration": 32,
+    "steps": ["棚、捋、挤、按", "重心左右转换", "动作连贯圆活"],
+    "breathPattern": "吸-呼-呼-呼",
+    "pathAssetName": "grasp_bird_tail"
+  },
+  {
+    "id": "88888888-8888-8888-8888-888888888888",
+    "name": "十字手",
+    "level": 1,
+    "duration": 18,
+    "steps": ["双手交叉", "缓慢收势", "呼吸归于平稳"],
+    "breathPattern": "吸-呼",
+    "pathAssetName": "cross_hands"
+  }
+]

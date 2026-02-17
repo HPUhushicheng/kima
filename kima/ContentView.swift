@@ -1,24 +1,16 @@
-//
-//  ContentView.swift
-//  kima
-//
-//  Created by comefly on 2026/2/17.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        RootTabView()
     }
 }
 
-#Preview {
-    ContentView()
+struct ContentView_Previews: PreviewProvider {
+    static var previews: some View {
+        ContentView()
+            .environmentObject(TeachingViewModel(repository: MovementRepository()))
+            .environmentObject(PracticeViewModel(recordStore: PracticeRecordStore()))
+            .environmentObject(StreakViewModel(recordStore: PracticeRecordStore()))
+    }
 }

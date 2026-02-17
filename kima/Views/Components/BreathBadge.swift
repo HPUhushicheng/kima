@@ -4,11 +4,15 @@ struct BreathBadge: View {
     let text: String
 
     var body: some View {
-        Text("呼吸: \(text)")
-            .font(.subheadline.weight(.semibold))
+        Text("呼吸 · \(text)")
+            .font(.footnote.weight(.semibold))
+            .foregroundStyle(TaijiTheme.ink)
             .padding(.horizontal, 12)
             .padding(.vertical, 8)
-            .background(Color.green.opacity(0.15))
-            .clipShape(Capsule())
+            .background(TaijiTheme.sand.opacity(0.75), in: Capsule())
+            .overlay(
+                Capsule()
+                    .stroke(TaijiTheme.clay.opacity(0.35), lineWidth: 1)
+            )
     }
 }

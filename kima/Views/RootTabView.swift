@@ -17,5 +17,6 @@ struct RootTabView: View {
                 Label("练习", systemImage: "figure.mind.and.body")
             }
         }
+        .tint(TaijiTheme.jade)
     }
 }

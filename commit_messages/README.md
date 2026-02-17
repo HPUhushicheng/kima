@@ -9,9 +9,10 @@
 
 ## 使用步骤
 1. 复制 `TEMPLATE.md`。
-2. 重命名为新版本文件（如 `V0002_...md`）。
+2. 重命名为新版本文件（如 `V0003_...md`）。
 3. 填写内容后再执行 git commit。
 
 ## 当前文件
 - `TEMPLATE.md`
 - `V0001_MVP_BASELINE.md`
+- `V0002_UI_POLISH_AND_MOTION.md`

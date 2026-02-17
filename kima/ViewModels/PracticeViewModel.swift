@@ -37,6 +37,19 @@ final class PracticeViewModel: ObservableObject {
         return "\(min(currentIndex + 1, queue.count))/\(queue.count)"
     }
 
+    var movementProgress: Double {
+        let total = max(currentMovement?.duration ?? 0, 1)
+        let elapsed = max(total - remainingSeconds, 0)
+        return min(max(Double(elapsed) / Double(total), 0), 1)
+    }
+
+    var totalProgress: Double {
+        guard !queue.isEmpty else { return 0 }
+        let completed = Double(currentIndex)
+        let active = state == .completed ? 1.0 : movementProgress
+        return min((completed + active) / Double(queue.count), 1)
+    }
+
     func start(plan: PracticePlanOption, source: [TaijiMovement]) {
         stopTimer()
         let count = min(plan.rawValue, source.count)

@@ -9,9 +9,9 @@ enum PracticePlanOption: Int, CaseIterable, Identifiable {
     var title: String {
         switch self {
         case .four:
-            return "4 式"
+            return L10n.tr("practice.plan.four", "4 forms")
         case .eight:
-            return "8 式"
+            return L10n.tr("practice.plan.eight", "8 forms")
         }
     }
 }
